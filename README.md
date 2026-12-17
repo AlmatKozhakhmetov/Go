@@ -1,0 +1,2 @@
+# Go
+ping go func
